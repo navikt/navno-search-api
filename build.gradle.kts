@@ -4,7 +4,7 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 plugins {
     val kotlinVersion = "2.4.21"
-    val springBootVersion = "4.1.2"
+    val springBootVersion = "4.2.0"
     val springDepMgmtVersion = "1.1.7"
     val versionsVersion = "0.67.0"
 
@@ -34,11 +34,11 @@ repositories {
 
 dependencies {
     val logstashVersion = "9.0"
-    val opensearchVersion = "3.1.4"
-    val opensearchTestcontainersVersion = "4.1.0"
+    val opensearchVersion = "3.1.5"
+    val opensearchTestcontainersVersion = "4.1.1"
     val testcontainersVersion = "1.21.4"
     val navnoSearchCommonVersion = "20261104210657-27a8724"
-    val kotestVersion = "6.2.6"
+    val kotestVersion = "6.2.7"
     val mockkVersion = "1.14.12"
     val jacksonVersion = "2.23.0"
 
