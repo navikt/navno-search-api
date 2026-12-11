@@ -48,6 +48,7 @@ object SearchConfig {
         ValidTypes.GUIDE.descriptor to 2.0f,
         ValidTypes.TEMASIDE.descriptor to 1.75f,
         ValidTypes.SITUASJONSSIDE.descriptor to 1.75f,
+        ValidTypes.SKJEMA.descriptor to 0.5f,
         ValidTypes.KONTOR.descriptor to 0.50f,
         ValidTypes.KONTOR_LEGACY.descriptor to 0.50f,
     )
