@@ -244,6 +244,17 @@
               }
             },
             "weight": 0.5
+          },
+          {
+            "filter": {
+              "term": {
+                "type": {
+                  "value": "skjema",
+                  "boost": 1.0
+                }
+              }
+            },
+            "weight": 0.5
           }
         ],
         "score_mode": "max",
