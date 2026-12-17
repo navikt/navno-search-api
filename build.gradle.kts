@@ -37,7 +37,7 @@ dependencies {
     val opensearchVersion = "3.1.4"
     val opensearchTestcontainersVersion = "4.1.0"
     val testcontainersVersion = "1.21.4"
-    val navnoSearchCommonVersion = "20261216130714-471ac6f"
+    val navnoSearchCommonVersion = "20261217114658-d997ce8"
     val kotestVersion = "6.2.6"
     val mockkVersion = "1.14.12"
     val jacksonVersion = "2.23.0"
